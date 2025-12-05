@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colegio San Agustín Cusco - Excelencia Educativa 2025</title>
+    <meta name="description" content="Colegio San Agustín Cusco - Educación de calidad en la capital histórica del Perú. Formamos líderes con valores andinos y visión global.">
+    <meta name="keywords" content="colegio Cusco, educación Perú 2025, colegio San Agustín, educación bilingüe Cusco, colegio privado Cusco">
+    <meta name="author" content="Colegio San Agustín Cusco">
+    
+    <meta property="og:title" content="Colegio San Agustín Cusco - 2025">
+    <meta property="og:description" content="Educación de excelencia en el corazón del Cusco histórico">
+    <meta property="og:image" content="assets/images/colegio-cusco.jpg">
+    <meta property="og:url" content="https://colegiosanagustincusco.edu.pe">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+  
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon-cusco.ico">
+    
+  
+    <style>
+        .cusco-theme {
+            --andes-green: #2E7D32;
+            --andes-gold: #FFD700;
+            --inca-red: #D32F2F;
+            --sky-blue: #0288D1;
+            --mountain-gray: #455A64;
+        }
+        
+        .andes-pattern {
+            background-image: url('assets/images/pattern-andino.png');
+            background-repeat: repeat;
+            background-size: 200px;
+            opacity: 0.05;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        
+        .inca-border {
+            border-bottom: 3px solid var(--andes-gold);
+            position: relative;
+        }
+        
+        .inca-border:after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: var(--inca-red);
+        }
+    </style>
+</head>
+<body class="light-mode cusco-theme">
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    
+    <div class="andes-pattern"></div>
+    
+    <div id="world-background" class="world-background" aria-hidden="true">
+        <div class="rotating-andes"></div>
+        <div class="stars"></div>
+        <div class="stars stars-2"></div>
+        <div class="constellation">
+            <div class="star-constellation" data-constellation="cruz-del-sur"></div>
+        </div>
+    </div>
+    
+    <div class="content-overlay"></div>
+    
+
+    <div class="year-banner">
+        <div class="container">
+            <span class="badge bg-warning text-dark">
+                <i class="fas fa-calendar-alt me-2"></i>Año Académico 2025
+            </span>
+            <span class="ms-3 badge bg-success">
+                <i class="fas fa-map-marker-alt me-2"></i>Cusco, Perú
+            </span>
+        </div>
+    </div>
+    
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top inca-border" role="navigation" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" aria-label="Colegio San Agustín Cusco - Inicio">
+                <div class="logo-container">
+                    <img src="logo.jpg" alt="Logo Colegio San Agustín Cusco" height="60" class="logo-light">
+                    <img src="logo.jpg" alt="Logo Colegio San Agustín Cusco" height="60" class="logo-dark d-none">
+                    <div class="logo-text">
+                        <span class="logo-title">Colegio San Agustín</span>
+                        <span class="logo-subtitle">Cusco - 2025</span>
+                    </div>
+                </div>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">
+                            <i class="fas fa-home me-1"></i>Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            <i class="fas fa-school me-1"></i>Nuestro Colegio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#academic">
+                            <i class="fas fa-graduation-cap me-1"></i>Académico 2025
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#admission">
+                            <i class="fas fa-user-plus me-1"></i>Admisiones 2025
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">
+                            <i class="fas fa-envelope me-1"></i>Contacto
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item ms-2">
+                        <div class="form-check form-switch mode-toggle">
+                            <input class="form-check-input" type="checkbox" id="darkModeToggle" 
+                                   aria-label="Cambiar entre modo claro y oscuro">
+                            <label class="form-check-label" for="darkModeToggle">
+                                <i class="fas fa-moon mode-icon"></i>
+                                <span class="visually-hidden">Modo oscuro</span>
+                            </label>
+                        </div>
+                    </li>
+                    
+                    <li class="nav-item ms-2">
+                        <a href="https://wa.me/51987654321?text=Hola,%20me%20interesa%20información%20del%20Colegio%20San%20Agustín%20Cusco%202025" 
+                           class="btn btn-success btn-sm whatsapp-btn" target="_blank" 
+                           aria-label="Contactar por WhatsApp">
+                            <i class="fab fa-whatsapp me-1"></i>WhatsApp
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" aria-labelledby="hero-heading">
+        <div class="container">
+            <div class="row min-vh-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="inca-sun mb-4">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    
+                    <h1 id="hero-heading" class="display-3 fw-bold mb-4 text-white">
+                        <span class="text-warning">Colegio San Agustín</span><br>
+                        <span class="h2">Cusco 2025</span>
+                    </h1>
+                    
+                    <p class="lead mb-5 text-white">
+                        <i class="fas fa-quote-left me-2"></i>
+                        Formando líderes con 
+                        <span class="text-warning fw-bold">identidad andina</span> y 
+                        <span class="text-warning fw-bold">visión global</span>
+                        <i class="fas fa-quote-right ms-2"></i>
+                    </p>
+                    
+                    <div class="hero-quote mb-5">
+                        <p class="text-light">
+                            <i class="fas fa-mountain me-2"></i>
+                            "Educamos desde el ombligo del mundo para el mundo entero"
+                        </p>
+                    </div>
+                    
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="#admission" class="btn btn-warning btn-lg px-5 py-3 text-dark">
+                            <i class="fas fa-calendar-check me-2"></i>Inscripciones 2025
+                        </a>
+                        <a href="#virtual-tour" class="btn btn-outline-light btn-lg px-5 py-3">
+                            <i class="fas fa-vr-cardboard me-2"></i>Tour Virtual 360°
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=ejemplo" 
+                           class="btn btn-danger btn-lg px-4 py-3" 
+                           target="_blank">
+                            <i class="fab fa-youtube me-2"></i>Video Presentación
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#main-content" class="scroll-down" aria-label="Desplazarse hacia abajo">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <main id="main-content">
+
+        <section id="about" class="py-5 about-section" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="section-header text-center mb-5">
+                    <h2 id="about-heading" class="mb-3">
+                        <i class="fas fa-mountain me-2 text-warning"></i>
+                        Nuestro Colegio en el Cusco
+                    </h2>
+                    <p class="lead text-muted">Fundado en 1985 en la capital histórica del Perú</p>
+                    <div class="header-divider">
+                        <div class="divider-line"></div>
+                        <i class="fas fa-sun divider-icon"></i>
+                        <div class="divider-line"></div>
+                    </div>
+                </div>
+                
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <div class="cusco-card p-4 rounded-4 shadow">
+                            <h3 class="h4 mb-4 text-warning">
+                                <i class="fas fa-landmark me-2"></i>Identidad Cusqueña
+                            </h3>
+                            <p class="mb-4">Situados en el corazón del Cusco histórico, combinamos la riqueza cultural andina con una educación moderna y de vanguardia.</p>
+                            
+                            <div class="row mt-4">
+                                <div class="col-md-6 mb-3">
+                                    <div class="feature-item andes-feature">
+                                        <i class="fas fa-hands-helping text-warning fa-2x mb-3"></i>
+                                        <h4 class="h5">Ayni Educativo</h4>
+                                        <p>Principio de reciprocidad andina aplicado a nuestra comunidad educativa.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="feature-item andes-feature">
+                                        <i class="fas fa-language text-warning fa-2x mb-3"></i>
+                                        <h4 class="h5">Trilingüismo</h4>
+                                        <p>Español, Quechua e inglés desde los primeros años.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="stats-card cusco-stats">
+                            <h3 class="h4 mb-4 text-center text-warning">40 Años de Excelencia</h3>
+                            <div class="row text-center">
+                                <div class="col-6 mb-4">
+                                    <div class="stat-number">40</div>
+                                    <div class="stat-label">Años Educando</div>
+                                </div>
+                                <div class="col-6 mb-4">
+                                    <div class="stat-number">95%</div>
+                                    <div class="stat-label">Ingreso a Universidad</div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="stat-number">2,000+</div>
+                                    <div class="stat-label">Egresados</div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="stat-number">15</div>
+                                    <div class="stat-label">Hectáreas Campus</div>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center mt-4">
+                                <span class="badge bg-warning text-dark me-2">
+                                    <i class="fas fa-award"></i> Certificado por MINEDU
+                                </span>
+                                <span class="badge bg-success">
+                                    <i class="fas fa-leaf"></i> Campus Eco-friendly
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row mt-5 pt-5">
+                    <div class="col-12">
+                        <div class="location-card p-4 rounded-4 shadow">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h3 class="h4 mb-3">
+                                        <i class="fas fa-map-marked-alt text-warning me-2"></i>
+                                        Ubicación Privilegiada
+                                    </h3>
+                                    <p class="mb-0">
+                                        <i class="fas fa-map-pin text-danger me-2"></i>
+                                        <strong>Dirección:</strong> Av. de la Cultura 1234, Cusco, Perú<br>
+                                        <i class="fas fa-clock text-primary me-2"></i>
+                                        <strong>Horario:</strong> Lunes a Viernes 7:00 AM - 6:00 PM<br>
+                                        <i class="fas fa-phone text-success me-2"></i>
+                                        <strong>Teléfono:</strong> (084) 123456
+                                    </p>
+                                </div>
+                                <div class="col-md-4 text-md-end">
+                                    <a href="https://goo.gl/maps/ejemplo" 
+                                       target="_blank" 
+                                       class="btn btn-outline-warning btn-lg">
+                                        <i class="fas fa-directions me-2"></i>Ver en Maps
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="academic" class="py-5 bg-light academic-section" aria-labelledby="academic-heading">
+            <div class="container">
+                <div class="section-header text-center mb-5">
+                    <h2 id="academic-heading" class="mb-3">
+                        <i class="fas fa-calendar-star me-2 text-warning"></i>
+                        Propuesta Académica 2025
+                    </h2>
+                    <p class="lead text-muted">Nuevos programas y metodologías para el año escolar 2025</p>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card program-card h-100 border-warning">
+                            <div class="card-icon bg-warning">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="card-body text-center">
+                                <span class="badge bg-danger mb-3">NOVEDAD 2025</span>
+                                <h3 class="card-title h5">Tecnología e IA</h3>
+                                <p class="card-text">Programa pionero en inteligencia artificial y robótica educativa para escolares.</p>
+                                <div class="program-details">
+                                    <span class="badge bg-primary">Desde 3° grado</span>
+                                    <span class="badge bg-success">Certificación MIT</span>
+                                </div>
+                                <div class="mt-3">
+                                    <small class="text-muted">
+                                        <i class="fas fa-bullhorn"></i> 
+                                        Incluye: Programación, IoT y ética digital
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4 mb-4">
+                        <div class="card program-card h-100 border-warning">
+                            <div class="card-icon bg-warning">
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                            <div class="card-body text-center">
+                                <span class="badge bg-danger mb-3">NOVEDAD 2025</span>
+                                <h3 class="card-title h5">Quechua Digital</h3>
+                                <p class="card-text">Enseñanza del quechua con herramientas digitales y realidad aumentada.</p>
+                                <div class="program-details">
+                                    <span class="badge bg-primary">Todos los niveles</span>
+                                    <span class="badge bg-success">MINCUL Certificado</span>
+                                </div>
+                                <div class="mt-3">
+                                    <small class="text-muted">
+                                        <i class="fas fa-bullhorn"></i> 
+                                        App móvil incluida con realidad aumentada
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4 mb-4">
+                        <div class="card program-card h-100 border-warning">
+                            <div class="card-icon bg-warning">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="card-body text-center">
+                                <h3 class="card-title h5">Ciencias Ambientales</h3>
+                                <p class="card-text">Programa de sostenibilidad y conservación de ecosistemas andinos.</p>
+                                <div class="program-details">
+                                    <span class="badge bg-primary">Laboratorios vivos</span>
+                                    <span class="badge bg-success">Alianza con SERNANP</span>
+                                </div>
+                                <div class="mt-3">
+                                    <small class="text-muted">
+                                        <i class="fas fa-bullhorn"></i> 
+                                        Visitas a reservas naturales incluidas
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row mt-5">
+                    <div class="col-12">
+                        <div class="calendar-card p-4 rounded-4 shadow">
+                            <h3 class="h4 mb-4 text-center text-warning">
+                                <i class="fas fa-calendar-alt me-2"></i>
+                                Calendario Académico 2025
+                            </h3>
+                            <div class="row text-center">
+                                <div class="col-md-3 mb-3">
+                                    <div class="calendar-item">
+                                        <div class="calendar-date bg-warning text-dark">10 Mar</div>
+                                        <div class="calendar-event">Inicio Clases</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 mb-3">
+                                    <div class="calendar-item">
+                                        <div class="calendar-date bg-primary text-white">24 Jun</div>
+                                        <div class="calendar-event">Inti Raymi Escolar</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 mb-3">
+                                    <div class="calendar-item">
+                                        <div class="calendar-date bg-success text-white">15-26 Jul</div>
+                                        <div class="calendar-event">Vacaciones de Medio Año</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 mb-3">
+                                    <div class="calendar-item">
+                                        <div class="calendar-date bg-danger text-white">12 Dic</div>
+                                        <div class="calendar-event">Fin de Año Escolar</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="virtual-tour" class="py-5" aria-labelledby="tour-heading">
+            <div class="container">
+                <div class="section-header text-center mb-5">
+                    <h2 id="tour-heading" class="mb-3">
+                        <i class="fas fa-camera me-2 text-warning"></i>
+                        Nuestro Cusco Educativo
+                    </h2>
+                    <p class="lead text-muted">Instalaciones modernas en la ciudad imperial</p>
+                </div>
+                
+                <div id="cuscoCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#cuscoCarousel" data-bs-slide-to="0" class="active" 
+                                aria-current="true" aria-label="Campus principal"></button>
+                        <button type="button" data-bs-target="#cuscoCarousel" data-bs-slide-to="1" 
+                                aria-label="Vista de los Andes"></button>
+                        <button type="button" data-bs-target="#cuscoCarousel" data-bs-slide-to="2" 
+                                aria-label="Actividades culturales"></button>
+                        <button type="button" data-bs-target="#cuscoCarousel" data-bs-slide-to="3" 
+                                aria-label="Instalaciones deportivas"></button>
+                    </div>
+                    
+                    <div class="carousel-inner rounded-4 shadow-lg">
+                        <div class="carousel-item active">
+                            <img src="1.jpg" class="d-block w-100" 
+                                 alt="Campus del Colegio San Agustín en Cusco con vista a los Andes">
+                            <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-4">
+                                <h3>Campus Andino</h3>
+                                <p>20,000 m² de instalaciones modernas con vista panorámica a la ciudad del Cusco</p>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <img src="2.jpeg" class="d-block w-100" 
+                                 alt="Vista panorámica de los Andes desde el colegio">
+                            <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-4">
+                                <h3>Vista a los Andes</h3>
+                                <p>Aulas con ventanales hacia las montañas sagradas del Cusco</p>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <img src="3.jpg" class="d-block w-100" 
+                                 alt="Estudiantes participando en actividades culturales cusqueñas">
+                            <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-4">
+                                <h3>Cultura Viva</h3>
+                                <p>Talleres de danza, música y artesanía andina como parte del currículo</p>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <img src="4.jpg" class="d-block w-100" 
+                                 alt="Instalaciones deportivas del colegio">
+                            <div class="carousel-caption bg-dark bg-opacity-75 rounded-3 p-4">
+                                <h3>Deporte Integral</h3>
+                                <p>Canchas de fútbol, básquet, voleibol y atletismo de competencia</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cuscoCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cuscoCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+
+                <div class="row mt-5">
+                    <div class="col-12 text-center">
+                        <div class="virtual-tour-card p-5 rounded-4 shadow bg-warning bg-opacity-10">
+                            <h3 class="h3 mb-4 text-warning">
+                                <i class="fas fa-vr-cardboard me-2"></i>
+                                Tour Virtual 360° - Cusco 2025
+                            </h3>
+                            <p class="lead mb-4">Recorre nuestras instalaciones desde cualquier lugar del mundo</p>
+                            <div class="d-flex flex-wrap justify-content-center gap-3">
+                                <a href="#" class="btn btn-warning btn-lg">
+                                    <i class="fas fa-play-circle me-2"></i>Iniciar Tour
+                                </a>
+                                <a href="#" class="btn btn-outline-warning btn-lg">
+                                    <i class="fas fa-mobile-alt me-2"></i>App Móvil
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="admission" class="py-5 admission-section" aria-labelledby="admission-heading">
+            <div class="container">
+                <div class="section-header text-center mb-5">
+                    <h2 id="admission-heading" class="mb-3">
+                        <i class="fas fa-door-open me-2 text-warning"></i>
+                        Admisiones 2025
+                    </h2>
+                    <p class="lead text-muted">Inscripciones abiertas para el año académico 2025</p>
+                </div>
+                
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <div class="admission-process">
+                            <div class="step">
+                                <div class="step-number bg-warning text-dark">1</div>
+                                <div class="step-content">
+                                    <h4 class="h5">Pre-inscripción Online</h4>
+                                    <p>Registro en nuestra plataforma digital hasta el 30 de noviembre 2024</p>
+                                    <a href="#contact" class="btn btn-sm btn-outline-warning">Registrarse ahora</a>
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number bg-warning text-dark">2</div>
+                                <div class="step-content">
+                                    <h4 class="h5">Evaluación Diagnóstica</h4>
+                                    <p>7-11 de diciembre 2024 - Modalidad presencial u online</p>
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number bg-warning text-dark">3</div>
+                                <div class="step-content">
+                                    <h4 class="h5">Entrevista Familiar</h4>
+                                    <p>Enero 2025 - Conoce a nuestro equipo directivo</p>
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number bg-warning text-dark">4</div>
+                                <div class="step-content">
+                                    <h4 class="h5">Matrícula 2025</h4>
+                                    <p>Febrero 2025 - ¡Bienvenido a la familia San Agustín Cusco!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="admission-card p-4 rounded-4 shadow border-warning">
+                            <h3 class="h4 mb-4 text-center text-warning">
+                                <i class="fas fa-percentage me-2"></i>
+                                Becas y Beneficios 2025
+                            </h3>
+                            <div class="benefits-list">
+                                <div class="benefit-item mb-3">
+                                    <i class="fas fa-graduation-cap text-warning me-2"></i>
+                                    <span><strong>Beca Excelencia Académica:</strong> Hasta 50% de descuento</span>
+                                </div>
+                                <div class="benefit-item mb-3">
+                                    <i class="fas fa-users text-warning me-2"></i>
+                                    <span><strong>Beca Hermanos:</strong> 20% adicional para segundo hermano</span>
+                                </div>
+                                <div class="benefit-item mb-3">
+                                    <i class="fas fa-trophy text-warning me-2"></i>
+                                    <span><strong>Beca Deportiva/Cultural:</strong> Para talentos destacados</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-hand-holding-heart text-warning me-2"></i>
+                                    <span><strong>Plan de Financiamiento:</strong> Hasta 12 cuotas sin interés</span>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center mt-4">
+                                <button class="btn btn-warning btn-lg" data-bs-toggle="modal" data-bs-target="#becasModal">
+                                    <i class="fas fa-file-contract me-2"></i>Postular a Beca
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5 contact-section" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="card shadow-lg border-0 overflow-hidden">
+                            <div class="row g-0">
+                                <div class="col-lg-5 d-none d-lg-block">
+                                    <div class="contact-info h-100 p-5 text-white position-relative">
+                                        <div class="contact-overlay"></div>
+                                        <div class="position-relative z-1">
+                                            <h3 class="mb-4">
+                                                <i class="fas fa-comments me-2"></i>
+                                                Contáctanos
+                                            </h3>
+                                            <p class="mb-4">Estamos aquí para guiarte en el proceso de admisión 2025</p>
+                                            
+                                            <div class="contact-details">
+                                                <div class="contact-item mb-3">
+                                                    <i class="fas fa-map-marker-alt me-3"></i>
+                                                    <div>
+                                                        <strong>Dirección</strong>
+                                                        <p>Av. de la Cultura 1234, Cusco, Perú</p>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="contact-item mb-3">
+                                                    <i class="fas fa-phone me-3"></i>
+                                                    <div>
+                                                        <strong>Teléfonos</strong>
+                                                        <p>(084) 123456 - 987654321</p>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="contact-item mb-3">
+                                                    <i class="fas fa-envelope me-3"></i>
+                                                    <div>
+                                                        <strong>Email</strong>
+                                                        <p>admisiones2025@sanagustincusco.edu.pe</p>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="contact-item">
+                                                    <i class="fas fa-clock me-3"></i>
+                                                    <div>
+                                                        <strong>Horario de Atención</strong>
+                                                        <p>Lunes a Viernes: 8:00 AM - 5:00 PM</p>
+                                                        <p>Sábados: 9:00 AM - 1:00 PM</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-7">
+                                    <div class="card-body p-5">
+                                        <h2 id="contact-heading" class="mb-4">
+                                            <i class="fas fa-edit me-2 text-warning"></i>
+                                            Solicita Información 2025
+                                        </h2>
+                                        
+                                        <form id="contactForm2025" novalidate>
+                                            <div class="row">
+                                                <div class="col-md-6 mb-3">
+                                                    <label for="contactName" class="form-label">
+                                                        <i class="fas fa-user me-1 text-warning"></i>
+                                                        Nombre completo *
+                                                    </label>
+                                                    <input type="text" class="form-control" id="contactName" required
+                                                           placeholder="Ingresa tu nombre completo">
+                                                    <div class="invalid-feedback">Por favor ingresa tu nombre completo.</div>
+                                                </div>
+                                                
+                                                <div class="col-md-6 mb-3">
+                                                    <label for="contactEmail" class="form-label">
+                                                        <i class="fas fa-envelope me-1 text-warning"></i>
+                                                        Correo electrónico *
+                                                    </label>
+                                                    <input type="email" class="form-control" id="contactEmail" required
+                                                           placeholder="ejemplo@correo.com">
+                                                    <div class="invalid-feedback">Por favor ingresa un correo válido.</div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="row">
+                                                <div class="col-md-6 mb-3">
+                                                    <label for="contactPhone" class="form-label">
+                                                        <i class="fas fa-phone me-1 text-warning"></i>
+                                                        Teléfono / WhatsApp *
+                                                    </label>
+                                                    <input type="tel" class="form-control" id="contactPhone" required
+                                                           placeholder="+51 987 654 321">
+                                                    <div class="invalid-feedback">Por favor ingresa tu número de teléfono.</div>
+                                                </div>
+                                                
+                                                <div class="col-md-6 mb-3">
+                                                    <label for="contactGrade" class="form-label">
+                                                        <i class="fas fa-graduation-cap me-1 text-warning"></i>
+                                                        Grado de interés 2025
+                                                    </label>
+                                                    <select class="form-select" id="contactGrade" required>
+                                                        <option value="">Selecciona el grado</option>
+                                                        <option value="inicial">Inicial (3-5 años)</option>
+                                                        <option value="primaria">Primaria (1°-6° grado)</option>
+                                                        <option value="secundaria">Secundaria (1°-5° año)</option>
+                                                    </select>
+                                                    <div class="invalid-feedback">Por favor selecciona un grado.</div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="mb-3">
+                                                <label for="contactMessage" class="form-label">
+                                                    <i class="fas fa-comment me-1 text-warning"></i>
+                                                    Mensaje o consulta *
+                                                </label>
+                                                <textarea class="form-control" id="contactMessage" rows="4" required
+                                                          placeholder="Cuéntanos sobre tu interés en nuestro colegio..."></textarea>
+                                                <div class="invalid-feedback">Por favor escribe un mensaje.</div>
+                                            </div>
+                                            
+                                            <div class="mb-3 form-check">
+                                                <input type="checkbox" class="form-check-input" id="contactTour" checked>
+                                                <label class="form-check-label" for="contactTour">
+                                                    <i class="fas fa-calendar-check me-1 text-warning"></i>
+                                                    Deseo agendar una visita al campus
+                                                </label>
+                                            </div>
+                                            
+                                            <div class="mb-3 form-check">
+                                                <input type="checkbox" class="form-check-input" id="contactBeca">
+                                                <label class="form-check-label" for="contactBeca">
+                                                    <i class="fas fa-award me-1 text-warning"></i>
+                                                    Me interesa información sobre becas 2025
+                                                </label>
+                                            </div>
+                                            
+                                            <div class="d-grid">
+                                                <button type="submit" class="btn btn-warning btn-lg">
+                                                    <i class="fas fa-paper-plane me-2"></i>Enviar Solicitud 2025
+                                                </button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="becasModal" tabindex="-1" aria-labelledby="becasModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title" id="becasModalLabel">
+                        <i class="fas fa-award me-2"></i>
+                        Programa de Becas 2025
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="card h-100 border-warning">
+                                <div class="card-body">
+                                    <h6 class="card-title text-warning">Beca Excelencia Académica</h6>
+                                    <p class="card-text">Para estudiantes con promedio mayor a 18/20 en los últimos 2 años.</p>
+                                    <ul class="small">
+                                        <li>Cobertura: Hasta 50%</li>
+                                        <li>Requisito: Prueba de conocimiento</li>
+                                        <li>Vigencia: Todo el año escolar</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card h-100 border-warning">
+                                <div class="card-body">
+                                    <h6 class="card-title text-warning">Beca Deportiva/Cultural</h6>
+                                    <p class="card-text">Para estudiantes con talento destacado en deportes o artes.</p>
+                                    <ul class="small">
+                                        <li>Cobertura: 30-40%</li>
+                                        <li>Requisito: Portafolio o video</li>
+                                        <li>Compromiso: Representar al colegio</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-muted small mt-3">
+                        <i class="fas fa-info-circle me-1"></i>
+                        Las postulaciones para becas 2025 cierran el 15 de diciembre 2024.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-warning" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="#contact" class="btn btn-warning" data-bs-dismiss="modal">Postular ahora</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="h5 mb-3">
+                        <i class="fas fa-mountain text-warning me-2"></i>
+                        Colegio San Agustín Cusco
+                    </h3>
+                    <p class="mb-3">Educando con excelencia desde el ombligo del mundo desde 1985.</p>
+                    <div class="footer-logo mb-3">
+                        <img src="logo.jpg" alt="Logo Colegio San Agustín Cusco" height="50">
+                    </div>
+                    <p class="small">
+                        <i class="fas fa-certificate text-warning me-1"></i>
+                        Resolución Directoral N° 0123-2025-MINEDU
+                    </p>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h3 class="h5 mb-3">Navegación</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#about" class="text-white-50 text-decoration-none">
+                            <i class="fas fa-chevron-right me-1 text-warning"></i>Nuestro Colegio</a></li>
+                        <li class="mb-2"><a href="#academic" class="text-white-50 text-decoration-none">
+                            <i class="fas fa-chevron-right me-1 text-warning"></i>Académico 2025</a></li>
+                        <li class="mb-2"><a href="#admission" class="text-white-50 text-decoration-none">
+                            <i class="fas fa-chevron-right me-1 text-warning"></i>Admisiones</a></li>
+                        <li><a href="#contact" class="text-white-50 text-decoration-none">
+                            <i class="fas fa-chevron-right me-1 text-warning"></i>Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h3 class="h5 mb-3">Contáctanos</h3>
+                    <p class="mb-2">
+                        <i class="fas fa-map-marker-alt text-warning me-2"></i>
+                        Av. de la Cultura 1234, Cusco
+                    </p>
+                    <p class="mb-2">
+                        <i class="fas fa-phone text-warning me-2"></i>
+                        (084) 123456
+                    </p>
+                    <p class="mb-2">
+                        <i class="fas fa-whatsapp text-success me-2"></i>
+                        +51 987 654 321
+                    </p>
+                    <p class="mb-0">
+                        <i class="fas fa-envelope text-warning me-2"></i>
+                        info@sanagustincusco.edu.pe
+                    </p>
+                </div>
+                
+                <div class="col-lg-3 mb-4">
+                    <h3 class="h5 mb-3">Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook" class="social-icon bg-facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-icon bg-instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="social-icon bg-youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" aria-label="TikTok" class="social-icon bg-tiktok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <button class="btn btn-outline-warning btn-sm" id="accessibility-toggle">
+                            <i class="fas fa-universal-access me-1"></i>Accesibilidad
+                        </button>
+                    </div>
+                    
+                    <div class="mt-4 text-center">
+                        <img src="assets/images/qr-app.png" alt="QR Code para app móvil" class="img-fluid qr-code" width="80">
+                        <p class="small mt-2">Escanea para nuestra app</p>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="bg-warning my-4">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">
+                        &copy; 2025 Colegio San Agustín Cusco. 
+                        <span class="text-warning">Todos los derechos reservados.</span>
+                    </p>
+                    <p class="small text-white-50 mb-0">
+                        RUC: 20123456789 | Código Modular: 1234567
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white-50 text-decoration-none me-3">
+                        Política de Privacidad
+                    </a>
+                    <a href="#" class="text-white-50 text-decoration-none">
+                        Términos de Uso
+                    </a>
+                    <p class="small text-white-50 mt-2 mb-0">
+                        Desarrollado con <i class="fas fa-heart text-danger"></i> en Cusco, Perú
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/51987654321?text=Hola,%20me%20interesa%20información%20del%20Colegio%20San%20Agustín%20Cusco%202025" 
+       class="whatsapp-float" target="_blank" 
+       aria-label="Chatear por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/dark-mode.js"></script>
+    <script src="js/andes-background.js"></script>
+    <script src="js/form-validation.js"></script>
+    
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+
+            const yearElements = document.querySelectorAll('.year-2025');
+            yearElements.forEach(el => {
+                el.textContent = '2025';
+            });
+            
+            const today = new Date();
+            const options = { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            };
+            const dateString = today.toLocaleDateString('es-PE', options);
+            
+            const dateElement = document.createElement('div');
+            dateElement.className = 'current-date text-center small text-muted mt-2';
+            dateElement.innerHTML = `<i class="fas fa-calendar-day me-1"></i>${dateString} - Cusco, Perú`;
+            document.querySelector('footer').prepend(dateElement);
+            
+            const deadline = new Date('2024-11-30');
+            const todayTime = today.getTime();
+            const deadlineTime = deadline.getTime();
+            const daysLeft = Math.ceil((deadlineTime - todayTime) / (1000 * 3600 * 24));
+            
+            if (daysLeft > 0) {
+                const counter = document.createElement('div');
+                counter.className = 'admission-counter alert alert-warning mt-3';
+                counter.innerHTML = `
+                    <i class="fas fa-clock me-2"></i>
+                    <strong>¡Atención!</strong> 
+                    Solo quedan <span class="badge bg-danger">${daysLeft}</span> días 
+                    para la pre-inscripción 2025
+                `;
+                document.querySelector('#admission').appendChild(counter);
+            }
+        });
+    </script>
+</body>
+</html>
